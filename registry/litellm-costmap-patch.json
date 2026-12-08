@@ -5,22 +5,10 @@
   "azure_ai/claude-sonnet-4-5": {
     "deprecation_date": "2026-11-30"
   },
-  "azure_ai/Cohere-parse-v5": {
-    "deprecation_date": "2026-12-15"
-  },
   "azure_ai/cohere-command-a": {
     "deprecation_date": "2027-02-15"
   },
-  "azure_ai/DeepSeek-V4-Flash-0731": {
-    "deprecation_date": "2026-12-03"
-  },
   "azure/whisper": {
     "deprecation_date": "2026-12-15"
-  },
-  "azure_ai/Cohere-Embed-V5-Fast": {
-    "deprecation_date": "2027-01-23"
-  },
-  "azure_ai/Cohere-Embed-V5-Pro": {
-    "deprecation_date": "2027-01-23"
   }
 }
