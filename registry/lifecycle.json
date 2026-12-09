@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-08T14:35:10.504249Z",
+  "generated_at": "2026-12-09T16:54:52.793069Z",
   "sources": {
     "anthropic": "ok",
     "azure": "ok",
@@ -28,7 +28,7 @@
       ],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "anthropic",
@@ -48,7 +48,7 @@
       ],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "anthropic",
@@ -68,7 +68,7 @@
       ],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "anthropic",
@@ -88,7 +88,7 @@
       ],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "anthropic",
@@ -108,7 +108,7 @@
       ],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "anthropic",
@@ -128,7 +128,7 @@
       ],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "anthropic",
@@ -148,7 +148,7 @@
       ],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "anthropic",
@@ -168,7 +168,7 @@
       ],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "anthropic",
@@ -188,7 +188,7 @@
       ],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "anthropic",
@@ -208,7 +208,7 @@
       ],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "anthropic",
@@ -228,7 +228,7 @@
       ],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "anthropic",
@@ -248,7 +248,7 @@
       ],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "anthropic",
@@ -268,7 +268,7 @@
       ],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "anthropic",
@@ -286,7 +286,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "anthropic",
@@ -304,7 +304,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "anthropic",
@@ -322,7 +322,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-11-10T11:19:38.945757Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "anthropic",
@@ -340,7 +340,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "anthropic",
@@ -358,7 +358,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "anthropic",
@@ -378,7 +378,7 @@
       ],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "anthropic",
@@ -398,7 +398,7 @@
       ],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "anthropic",
@@ -418,7 +418,7 @@
       ],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "anthropic",
@@ -436,7 +436,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "anthropic",
@@ -454,7 +454,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "anthropic",
@@ -472,7 +472,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-11-10T11:19:38.945757Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "anthropic",
@@ -490,7 +490,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "anthropic",
@@ -510,7 +510,7 @@
       ],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "anthropic",
@@ -530,7 +530,7 @@
       ],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "anthropic",
@@ -550,7 +550,7 @@
       ],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "anthropic",
@@ -568,7 +568,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "anthropic",
@@ -586,7 +586,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "anthropic",
@@ -604,7 +604,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "anthropic",
@@ -622,7 +622,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "anthropic",
@@ -640,7 +640,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "anthropic",
@@ -660,7 +660,7 @@
       ],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "anthropic",
@@ -680,7 +680,7 @@
       ],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "anthropic",
@@ -698,7 +698,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "anthropic",
@@ -716,7 +716,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "anthropic",
@@ -734,7 +734,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "azure",
@@ -754,7 +754,7 @@
       ],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "azure",
@@ -772,7 +772,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-11-19T11:48:41.884889Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "azure",
@@ -790,7 +790,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-11-19T11:48:41.884889Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "azure",
@@ -812,7 +812,7 @@
       ],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "azure",
@@ -869,7 +869,7 @@
       ],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "azure",
@@ -890,7 +890,7 @@
       ],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "azure",
@@ -908,7 +908,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "azure",
@@ -949,7 +949,7 @@
       ],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "azure",
@@ -969,7 +969,7 @@
       ],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "azure",
@@ -987,7 +987,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-11-19T11:48:41.884889Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "azure",
@@ -1005,7 +1005,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-11-19T11:48:41.884889Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "azure",
@@ -1105,7 +1105,7 @@
       ],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "azure",
@@ -1125,7 +1125,7 @@
       ],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "azure",
@@ -1145,7 +1145,7 @@
       ],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "azure",
@@ -1163,7 +1163,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "azure",
@@ -1181,7 +1181,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "azure",
@@ -1199,7 +1199,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-11-19T11:48:41.884889Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "azure",
@@ -1217,7 +1217,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-11-19T11:48:41.884889Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "azure",
@@ -1235,7 +1235,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-11-19T11:48:41.884889Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "azure",
@@ -1253,7 +1253,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "azure",
@@ -1271,7 +1271,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "azure",
@@ -1289,7 +1289,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "azure",
@@ -1307,7 +1307,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "azure",
@@ -1325,7 +1325,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "azure",
@@ -1343,7 +1343,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "azure",
@@ -1361,7 +1361,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "azure",
@@ -1379,7 +1379,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-11-07T10:21:27.355041Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "azure",
@@ -1433,7 +1433,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "azure",
@@ -1451,7 +1451,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "azure",
@@ -1469,7 +1469,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "azure",
@@ -1507,7 +1507,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "azure",
@@ -1525,7 +1525,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "azure",
@@ -1543,7 +1543,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "azure",
@@ -1561,7 +1561,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-11-19T11:48:41.884889Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "azure",
@@ -1579,7 +1579,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-11-19T11:48:41.884889Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "azure",
@@ -1599,7 +1599,7 @@
       ],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "azure",
@@ -1617,7 +1617,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-11-19T11:48:41.884889Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "azure",
@@ -1637,7 +1637,7 @@
       ],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "azure",
@@ -1655,7 +1655,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-11-19T11:48:41.884889Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "azure",
@@ -1727,7 +1727,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-11-19T11:48:41.884889Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "azure",
@@ -1747,7 +1747,7 @@
       ],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "azure",
@@ -1765,7 +1765,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "azure",
@@ -1785,7 +1785,7 @@
       ],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "azure",
@@ -1805,7 +1805,7 @@
       ],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "azure",
@@ -1825,7 +1825,7 @@
       ],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "azure",
@@ -1845,7 +1845,7 @@
       ],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "azure",
@@ -1865,7 +1865,7 @@
       ],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "azure",
@@ -1940,7 +1940,7 @@
       ],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "azure",
@@ -1958,7 +1958,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "azure",
@@ -1976,7 +1976,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "azure",
@@ -1996,7 +1996,7 @@
       ],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "azure",
@@ -2016,7 +2016,7 @@
       ],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "azure",
@@ -2034,7 +2034,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "azure",
@@ -2052,7 +2052,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "azure",
@@ -2092,7 +2092,7 @@
       ],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "azure",
@@ -2110,7 +2110,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "azure",
@@ -2128,7 +2128,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "azure",
@@ -2146,7 +2146,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "azure",
@@ -2164,7 +2164,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "azure",
@@ -2182,7 +2182,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "azure",
@@ -2200,7 +2200,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "azure",
@@ -2218,7 +2218,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "azure",
@@ -2238,7 +2238,7 @@
       ],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "azure",
@@ -2256,7 +2256,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "azure",
@@ -2274,7 +2274,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "azure",
@@ -2292,7 +2292,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "azure",
@@ -2310,7 +2310,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "azure",
@@ -2332,7 +2332,7 @@
       ],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "azure",
@@ -2353,7 +2353,7 @@
       ],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "azure",
@@ -2371,7 +2371,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "azure",
@@ -2389,7 +2389,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "azure",
@@ -2407,7 +2407,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "azure",
@@ -2427,7 +2427,7 @@
       ],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "azure",
@@ -2447,7 +2447,7 @@
       ],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "azure",
@@ -2467,7 +2467,7 @@
       ],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "azure",
@@ -2485,7 +2485,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "azure",
@@ -2503,7 +2503,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "azure",
@@ -2521,7 +2521,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "azure",
@@ -2539,7 +2539,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "azure",
@@ -2557,7 +2557,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "azure",
@@ -2575,7 +2575,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "azure",
@@ -2593,7 +2593,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "azure",
@@ -2611,7 +2611,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "azure",
@@ -2669,7 +2669,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "azure",
@@ -2687,7 +2687,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "azure",
@@ -2705,7 +2705,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "azure",
@@ -2723,7 +2723,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "azure",
@@ -2741,7 +2741,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "azure",
@@ -2779,7 +2779,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "azure",
@@ -2797,7 +2797,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "azure",
@@ -2815,7 +2815,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "azure",
@@ -2833,7 +2833,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "azure",
@@ -2891,7 +2891,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "azure",
@@ -2929,7 +2929,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "azure",
@@ -2947,7 +2947,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "azure",
@@ -2965,7 +2965,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "azure",
@@ -2983,7 +2983,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "azure",
@@ -3001,7 +3001,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "azure",
@@ -3019,7 +3019,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "azure",
@@ -3037,7 +3037,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "azure",
@@ -3055,7 +3055,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "azure",
@@ -3073,7 +3073,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "azure",
@@ -3091,7 +3091,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-11-19T11:48:41.884889Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "azure",
@@ -3109,7 +3109,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-11-19T11:48:41.884889Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "azure",
@@ -3127,7 +3127,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-11-19T11:48:41.884889Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "azure",
@@ -3145,7 +3145,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-11-19T11:48:41.884889Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "azure",
@@ -3163,7 +3163,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-11-19T11:48:41.884889Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "azure",
@@ -3181,7 +3181,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "azure",
@@ -3199,7 +3199,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "azure",
@@ -3217,7 +3217,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "azure",
@@ -3235,7 +3235,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "azure",
@@ -3253,7 +3253,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "azure",
@@ -3271,7 +3271,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "azure",
@@ -3289,7 +3289,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "azure",
@@ -3307,7 +3307,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "azure",
@@ -3325,7 +3325,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "azure",
@@ -3343,7 +3343,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "azure",
@@ -3361,7 +3361,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "azure",
@@ -3379,7 +3379,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "azure",
@@ -3397,7 +3397,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "azure",
@@ -3415,7 +3415,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "azure",
@@ -3433,7 +3433,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "azure",
@@ -3451,7 +3451,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-11-19T11:48:41.884889Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "azure",
@@ -3469,7 +3469,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-11-19T11:48:41.884889Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "azure",
@@ -3487,7 +3487,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "azure",
@@ -3505,7 +3505,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "azure",
@@ -3523,7 +3523,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "azure",
@@ -3543,7 +3543,7 @@
       ],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "azure",
@@ -3561,7 +3561,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "azure",
@@ -3579,7 +3579,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "azure",
@@ -3597,7 +3597,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "azure",
@@ -3615,7 +3615,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "azure",
@@ -3633,7 +3633,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-11-19T11:48:41.884889Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "azure",
@@ -3651,7 +3651,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-11-19T11:48:41.884889Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "azure",
@@ -3669,7 +3669,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-11-19T11:48:41.884889Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "azure",
@@ -3727,7 +3727,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "azure",
@@ -3745,7 +3745,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "azure",
@@ -3763,7 +3763,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "azure",
@@ -3781,7 +3781,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "azure",
@@ -3799,7 +3799,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "azure",
@@ -3857,7 +3857,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-11-19T11:48:41.884889Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "azure",
@@ -3875,7 +3875,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-11-19T11:48:41.884889Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "azure",
@@ -3893,7 +3893,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-11-19T11:48:41.884889Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "azure",
@@ -3911,7 +3911,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "azure",
@@ -3952,7 +3952,7 @@
       ],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "azure",
@@ -3970,7 +3970,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-11-12T11:25:25.303004Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "azure",
@@ -3990,7 +3990,7 @@
       ],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "azure",
@@ -4008,7 +4008,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-11-19T11:48:41.884889Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "azure",
@@ -4026,7 +4026,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-11-19T11:48:41.884889Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "azure",
@@ -4046,7 +4046,7 @@
       ],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "azure",
@@ -4064,7 +4064,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "azure",
@@ -4082,7 +4082,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "azure",
@@ -4100,7 +4100,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "azure",
@@ -4120,7 +4120,7 @@
       ],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "azure",
@@ -4140,7 +4140,7 @@
       ],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "azure",
@@ -4160,7 +4160,7 @@
       ],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "azure",
@@ -4180,7 +4180,7 @@
       ],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "azure",
@@ -4200,7 +4200,7 @@
       ],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "azure",
@@ -4220,7 +4220,7 @@
       ],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "azure",
@@ -4240,7 +4240,7 @@
       ],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "azure",
@@ -4296,7 +4296,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "azure",
@@ -4314,7 +4314,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "azure",
@@ -4332,7 +4332,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "azure",
@@ -4350,7 +4350,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "azure",
@@ -4370,7 +4370,7 @@
       ],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "azure",
@@ -4388,7 +4388,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "azure",
@@ -4406,7 +4406,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "azure",
@@ -4424,7 +4424,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "bedrock",
@@ -4442,7 +4442,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "bedrock",
@@ -4460,7 +4460,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "bedrock",
@@ -4478,7 +4478,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "bedrock",
@@ -4496,7 +4496,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "bedrock",
@@ -4514,7 +4514,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "bedrock",
@@ -4532,7 +4532,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "bedrock",
@@ -4550,7 +4550,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "bedrock",
@@ -4568,7 +4568,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "bedrock",
@@ -4586,7 +4586,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "bedrock",
@@ -4604,7 +4604,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "bedrock",
@@ -4622,7 +4622,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "bedrock",
@@ -4640,7 +4640,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "bedrock",
@@ -4658,7 +4658,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-11-24T13:51:26.996169Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "bedrock",
@@ -4676,7 +4676,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "bedrock",
@@ -4694,7 +4694,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "bedrock",
@@ -4712,7 +4712,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "bedrock",
@@ -4730,7 +4730,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "bedrock",
@@ -4748,7 +4748,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "bedrock",
@@ -4766,7 +4766,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "bedrock",
@@ -4784,7 +4784,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "bedrock",
@@ -4802,7 +4802,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "bedrock",
@@ -4820,7 +4820,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "bedrock",
@@ -4838,7 +4838,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "bedrock",
@@ -4856,7 +4856,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "bedrock",
@@ -4874,7 +4874,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "bedrock",
@@ -4892,7 +4892,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "bedrock",
@@ -4910,7 +4910,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "bedrock",
@@ -4928,7 +4928,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "bedrock",
@@ -4946,7 +4946,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "bedrock",
@@ -4964,7 +4964,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "bedrock",
@@ -4982,7 +4982,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "bedrock",
@@ -5000,7 +5000,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "bedrock",
@@ -5018,7 +5018,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "bedrock",
@@ -5036,7 +5036,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "bedrock",
@@ -5054,7 +5054,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "bedrock",
@@ -5072,7 +5072,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "bedrock",
@@ -5090,7 +5090,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "bedrock",
@@ -5108,7 +5108,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "bedrock",
@@ -5126,7 +5126,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "bedrock",
@@ -5144,7 +5144,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "bedrock",
@@ -5162,7 +5162,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "bedrock",
@@ -5180,7 +5180,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "bedrock",
@@ -5198,7 +5198,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "bedrock",
@@ -5216,7 +5216,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-20T08:38:54.711088Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "bedrock",
@@ -5234,7 +5234,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-20T08:38:54.711088Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "bedrock",
@@ -5252,7 +5252,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "bedrock",
@@ -5270,7 +5270,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "bedrock",
@@ -5288,7 +5288,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "bedrock",
@@ -5306,7 +5306,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "gemini",
@@ -5326,7 +5326,7 @@
       ],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "gemini",
@@ -5366,7 +5366,7 @@
       ],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "gemini",
@@ -5386,7 +5386,7 @@
       ],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "gemini",
@@ -5406,7 +5406,7 @@
       ],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "gemini",
@@ -5426,7 +5426,7 @@
       ],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "gemini",
@@ -5446,7 +5446,7 @@
       ],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "gemini",
@@ -5466,7 +5466,7 @@
       ],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "gemini",
@@ -5486,7 +5486,7 @@
       ],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "gemini",
@@ -5506,14 +5506,14 @@
       ],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "gemini",
       "model_id": "gemini-2.0-flash-preview-image-generation",
       "state": "deprecated",
       "source_url": "https://ai.google.dev/gemini-api/docs/deprecations.md.txt",
-      "evidence": "| `gemini-2.0-flash-preview-image-generation` | May 7, 2025 | November 14, 2025 | `gemini-nano-banana-2.1` |",
+      "evidence": "| `gemini-2.0-flash-preview-image-generation` | May 7, 2025 | November 14, 2025 | `gemini-nano-banana-3` |",
       "version": null,
       "vendor": "Nano Banana models",
       "released_on": "2025-05-07",
@@ -5522,11 +5522,11 @@
       "retire_on": "2025-11-14",
       "retire_on_is_floor": false,
       "replacements": [
-        "gemini-nano-banana-2.1"
+        "gemini-nano-banana-3"
       ],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "gemini",
@@ -5546,7 +5546,7 @@
       ],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "gemini",
@@ -5566,7 +5566,7 @@
       ],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "gemini",
@@ -5586,14 +5586,14 @@
       ],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "gemini",
       "model_id": "gemini-2.5-flash-image-preview",
       "state": "deprecated",
       "source_url": "https://ai.google.dev/gemini-api/docs/deprecations.md.txt",
-      "evidence": "| `gemini-2.5-flash-image-preview` | May 7, 2025 | January 15, 2026 | `gemini-nano-banana-2.1` |",
+      "evidence": "| `gemini-2.5-flash-image-preview` | May 7, 2025 | January 15, 2026 | `gemini-nano-banana-3` |",
       "version": null,
       "vendor": "Nano Banana models",
       "released_on": "2025-05-07",
@@ -5602,11 +5602,11 @@
       "retire_on": "2026-01-15",
       "retire_on_is_floor": false,
       "replacements": [
-        "gemini-nano-banana-2.1"
+        "gemini-nano-banana-3"
       ],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "gemini",
@@ -5624,7 +5624,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "gemini",
@@ -5644,7 +5644,7 @@
       ],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "gemini",
@@ -5664,7 +5664,7 @@
       ],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "gemini",
@@ -5684,7 +5684,7 @@
       ],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "gemini",
@@ -5704,7 +5704,7 @@
       ],
       "ambiguous": false,
       "first_seen": "2026-11-16T11:34:06.704484Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "gemini",
@@ -5745,7 +5745,7 @@
       ],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "gemini",
@@ -5765,7 +5765,7 @@
       ],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "gemini",
@@ -5785,7 +5785,7 @@
       ],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "gemini",
@@ -5805,7 +5805,7 @@
       ],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "gemini",
@@ -5825,7 +5825,7 @@
       ],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "gemini",
@@ -5846,7 +5846,7 @@
       ],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "gemini",
@@ -5866,7 +5866,7 @@
       ],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "gemini",
@@ -5884,7 +5884,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "gemini",
@@ -5904,7 +5904,7 @@
       ],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "gemini",
@@ -5924,14 +5924,14 @@
       ],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "gemini",
       "model_id": "gemini-3.1-flash-image",
       "state": "active",
       "source_url": "https://ai.google.dev/gemini-api/docs/deprecations.md.txt",
-      "evidence": "| `gemini-3.1-flash-image` | May 28, 2026 | No shutdown date announced | `gemini-nano-banana-2.1` |",
+      "evidence": "| `gemini-3.1-flash-image` | May 28, 2026 | No shutdown date announced | `gemini-nano-banana-3` |",
       "version": null,
       "vendor": "Nano Banana models",
       "released_on": "2026-05-28",
@@ -5940,18 +5940,18 @@
       "retire_on": null,
       "retire_on_is_floor": false,
       "replacements": [
-        "gemini-nano-banana-2.1"
+        "gemini-nano-banana-3"
       ],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "gemini",
       "model_id": "gemini-3.1-flash-image-preview",
       "state": "deprecated",
       "source_url": "https://ai.google.dev/gemini-api/docs/deprecations.md.txt",
-      "evidence": "| `gemini-3.1-flash-image-preview` | February 26, 2026 | June 25, 2026 | `gemini-nano-banana-2.1` |",
+      "evidence": "| `gemini-3.1-flash-image-preview` | February 26, 2026 | June 25, 2026 | `gemini-nano-banana-3` |",
       "version": null,
       "vendor": "Nano Banana models",
       "released_on": "2026-02-26",
@@ -5960,11 +5960,11 @@
       "retire_on": "2026-06-25",
       "retire_on_is_floor": false,
       "replacements": [
-        "gemini-nano-banana-2.1"
+        "gemini-nano-banana-3"
       ],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "gemini",
@@ -5984,7 +5984,7 @@
       ],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "gemini",
@@ -6002,7 +6002,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "gemini",
@@ -6022,7 +6022,7 @@
       ],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "gemini",
@@ -6042,7 +6042,7 @@
       ],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "gemini",
@@ -6063,7 +6063,7 @@
       ],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "gemini",
@@ -6081,7 +6081,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "gemini",
@@ -6101,7 +6101,7 @@
       ],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "gemini",
@@ -6119,7 +6119,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "gemini",
@@ -6139,7 +6139,7 @@
       ],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "gemini",
@@ -6157,7 +6157,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "gemini",
@@ -6175,7 +6175,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "gemini",
@@ -6193,7 +6193,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "gemini",
@@ -6213,7 +6213,7 @@
       ],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "gemini",
@@ -6231,7 +6231,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "gemini",
@@ -6249,7 +6249,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "gemini",
@@ -6267,7 +6267,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "gemini",
@@ -6287,7 +6287,7 @@
       ],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "gemini",
@@ -6307,7 +6307,7 @@
       ],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "gemini",
@@ -6328,7 +6328,7 @@
       ],
       "ambiguous": false,
       "first_seen": "2026-11-16T11:34:06.704484Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "gemini",
@@ -6346,7 +6346,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-11-16T11:34:06.704484Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "gemini",
@@ -6364,7 +6364,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-11-16T11:34:06.704484Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "gemini",
@@ -6382,7 +6382,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-12-03T02:31:15.836195Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "gemini",
@@ -6400,7 +6400,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-12-03T02:31:15.836195Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "gemini",
@@ -6418,7 +6418,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-11-19T11:48:41.884889Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "gemini",
@@ -6436,7 +6436,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-11-16T11:34:06.704484Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "gemini",
@@ -6456,7 +6456,7 @@
       ],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "gemini",
@@ -6474,7 +6474,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "gemini",
@@ -6494,7 +6494,7 @@
       ],
       "ambiguous": false,
       "first_seen": "2026-11-16T11:34:06.704484Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "gemini",
@@ -6514,7 +6514,7 @@
       ],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "gemini",
@@ -6534,7 +6534,7 @@
       ],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "gemini",
@@ -6554,7 +6554,7 @@
       ],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "gemini",
@@ -6572,7 +6572,25 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
+    },
+    {
+      "platform": "gemini",
+      "model_id": "gemini-nano-banana-3",
+      "state": "active",
+      "source_url": "https://ai.google.dev/gemini-api/docs/deprecations.md.txt",
+      "evidence": "| `gemini-nano-banana-3` | December 8, 2026 | No shutdown date announced |  |",
+      "version": null,
+      "vendor": "Nano Banana models",
+      "released_on": "2026-12-08",
+      "announced_on": null,
+      "deprecated_on": null,
+      "retire_on": null,
+      "retire_on_is_floor": false,
+      "replacements": [],
+      "ambiguous": false,
+      "first_seen": "2026-12-09T16:54:50.997571Z",
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "gemini",
@@ -6592,7 +6610,7 @@
       ],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "gemini",
@@ -6610,7 +6628,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-11-16T11:34:06.704484Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "gemini",
@@ -6630,7 +6648,7 @@
       ],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "gemini",
@@ -6650,7 +6668,7 @@
       ],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "gemini",
@@ -6670,7 +6688,7 @@
       ],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "gemini",
@@ -6688,7 +6706,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-20T08:38:54.711088Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "gemini",
@@ -6706,7 +6724,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-20T08:38:54.711088Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "gemini",
@@ -6724,14 +6742,14 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-11-20T11:49:12.145930Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "gemini",
       "model_id": "imagen-3.0-generate-002",
       "state": "deprecated",
       "source_url": "https://ai.google.dev/gemini-api/docs/deprecations.md.txt",
-      "evidence": "| `imagen-3.0-generate-002` | February 6, 2025 | November 10, 2025 | `gemini-nano-banana-2.1` |",
+      "evidence": "| `imagen-3.0-generate-002` | February 6, 2025 | November 10, 2025 | `gemini-nano-banana-3` |",
       "version": null,
       "vendor": "Imagen models",
       "released_on": "2025-02-06",
@@ -6740,18 +6758,18 @@
       "retire_on": "2025-11-10",
       "retire_on_is_floor": false,
       "replacements": [
-        "gemini-nano-banana-2.1"
+        "gemini-nano-banana-3"
       ],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "gemini",
       "model_id": "imagen-4.0-fast-generate-001",
       "state": "deprecated",
       "source_url": "https://ai.google.dev/gemini-api/docs/deprecations.md.txt",
-      "evidence": "| `imagen-4.0-fast-generate-001` | June 24, 2025 | August 17, 2026 | `gemini-nano-banana-2.1` |",
+      "evidence": "| `imagen-4.0-fast-generate-001` | June 24, 2025 | August 17, 2026 | `gemini-nano-banana-3` |",
       "version": null,
       "vendor": "Imagen models",
       "released_on": "2025-06-24",
@@ -6760,18 +6778,18 @@
       "retire_on": "2026-08-17",
       "retire_on_is_floor": false,
       "replacements": [
-        "gemini-nano-banana-2.1"
+        "gemini-nano-banana-3"
       ],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "gemini",
       "model_id": "imagen-4.0-generate-001",
       "state": "deprecated",
       "source_url": "https://ai.google.dev/gemini-api/docs/deprecations.md.txt",
-      "evidence": "| `imagen-4.0-generate-001` | June 24, 2025 | August 17, 2026 | `gemini-nano-banana-2.1` |",
+      "evidence": "| `imagen-4.0-generate-001` | June 24, 2025 | August 17, 2026 | `gemini-nano-banana-3` |",
       "version": null,
       "vendor": "Imagen models",
       "released_on": "2025-06-24",
@@ -6780,18 +6798,18 @@
       "retire_on": "2026-08-17",
       "retire_on_is_floor": false,
       "replacements": [
-        "gemini-nano-banana-2.1"
+        "gemini-nano-banana-3"
       ],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "gemini",
       "model_id": "imagen-4.0-generate-preview-06-06",
       "state": "deprecated",
       "source_url": "https://ai.google.dev/gemini-api/docs/deprecations.md.txt",
-      "evidence": "| `imagen-4.0-generate-preview-06-06` | June 24, 2025 | February 17, 2026 | `gemini-nano-banana-2.1` |",
+      "evidence": "| `imagen-4.0-generate-preview-06-06` | June 24, 2025 | February 17, 2026 | `gemini-nano-banana-3` |",
       "version": null,
       "vendor": "Imagen models",
       "released_on": "2025-06-24",
@@ -6800,18 +6818,18 @@
       "retire_on": "2026-02-17",
       "retire_on_is_floor": false,
       "replacements": [
-        "gemini-nano-banana-2.1"
+        "gemini-nano-banana-3"
       ],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "gemini",
       "model_id": "imagen-4.0-ultra-generate-001",
       "state": "deprecated",
       "source_url": "https://ai.google.dev/gemini-api/docs/deprecations.md.txt",
-      "evidence": "| `imagen-4.0-ultra-generate-001` | June 24, 2025 | August 17, 2026 | `gemini-nano-banana-2.1` |",
+      "evidence": "| `imagen-4.0-ultra-generate-001` | June 24, 2025 | August 17, 2026 | `gemini-nano-banana-3` |",
       "version": null,
       "vendor": "Imagen models",
       "released_on": "2025-06-24",
@@ -6820,18 +6838,18 @@
       "retire_on": "2026-08-17",
       "retire_on_is_floor": false,
       "replacements": [
-        "gemini-nano-banana-2.1"
+        "gemini-nano-banana-3"
       ],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "gemini",
       "model_id": "imagen-4.0-ultra-generate-preview-06-06",
       "state": "deprecated",
       "source_url": "https://ai.google.dev/gemini-api/docs/deprecations.md.txt",
-      "evidence": "| `imagen-4.0-ultra-generate-preview-06-06` | June 24, 2025 | February 17, 2026 | `gemini-nano-banana-2.1` |",
+      "evidence": "| `imagen-4.0-ultra-generate-preview-06-06` | June 24, 2025 | February 17, 2026 | `gemini-nano-banana-3` |",
       "version": null,
       "vendor": "Imagen models",
       "released_on": "2025-06-24",
@@ -6840,11 +6858,11 @@
       "retire_on": "2026-02-17",
       "retire_on_is_floor": false,
       "replacements": [
-        "gemini-nano-banana-2.1"
+        "gemini-nano-banana-3"
       ],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "gemini",
@@ -6862,7 +6880,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "gemini",
@@ -6882,7 +6900,7 @@
       ],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "gemini",
@@ -6900,25 +6918,29 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "gemini",
       "model_id": "lyria-realtime-exp",
-      "state": "preview",
+      "state": "deprecated",
       "source_url": "https://ai.google.dev/gemini-api/docs/deprecations.md.txt",
-      "evidence": "| `lyria-realtime-exp` | May 20, 2025 | No shutdown date announced |  |",
+      "evidence": "| `lyria-realtime-exp` | May 20, 2025 | December 15, 2026 | None (`lyria-realtime-exp` and the Live Music API `BidiGenerateMusic` endpoint will shut down on December 15, 2026, with no automatic rerouting. For non-real-time music generation, see [`lyria-3.5`](/docs/models/lyria-3.5) and [`lyria-3-clip-preview`](/docs/models/lyria-3-clip-preview).) |",
       "version": null,
       "vendor": "Lyria models",
       "released_on": "2025-05-20",
       "announced_on": null,
       "deprecated_on": null,
-      "retire_on": null,
+      "retire_on": "2026-12-15",
       "retire_on_is_floor": false,
-      "replacements": [],
+      "replacements": [
+        "BidiGenerateMusic",
+        "lyria-3.5",
+        "lyria-3-clip-preview"
+      ],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "gemini",
@@ -6938,7 +6960,7 @@
       ],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "gemini",
@@ -6958,7 +6980,7 @@
       ],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "gemini",
@@ -6978,7 +7000,7 @@
       ],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "gemini",
@@ -6998,7 +7020,7 @@
       ],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "gemini",
@@ -7018,7 +7040,7 @@
       ],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "gemini",
@@ -7038,7 +7060,7 @@
       ],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "gemini",
@@ -7058,7 +7080,7 @@
       ],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "gemini",
@@ -7078,7 +7100,7 @@
       ],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "gemini",
@@ -7098,7 +7120,7 @@
       ],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "openai",
@@ -7116,7 +7138,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "openai",
@@ -7134,7 +7156,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "openai",
@@ -7152,7 +7174,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "openai",
@@ -7170,7 +7192,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "openai",
@@ -7188,7 +7210,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "openai",
@@ -7206,7 +7228,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "openai",
@@ -7224,7 +7246,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "openai",
@@ -7242,7 +7264,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "openai",
@@ -7260,7 +7282,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "openai",
@@ -7278,7 +7300,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "openai",
@@ -7296,7 +7318,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "openai",
@@ -7314,7 +7336,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "openai",
@@ -7332,7 +7354,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "openai",
@@ -7350,7 +7372,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "openai",
@@ -7368,7 +7390,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "openai",
@@ -7386,7 +7408,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "openai",
@@ -7404,7 +7426,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "openai",
@@ -7422,7 +7444,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "openai",
@@ -7440,7 +7462,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "openai",
@@ -7458,7 +7480,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "openai",
@@ -7476,7 +7498,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "openai",
@@ -7494,7 +7516,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "openai",
@@ -7512,7 +7534,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "openai",
@@ -7630,7 +7652,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "openai",
@@ -7648,7 +7670,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "openai",
@@ -7666,7 +7688,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "openai",
@@ -7684,7 +7706,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "openai",
@@ -7702,7 +7724,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "openai",
@@ -7720,7 +7742,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "openai",
@@ -7738,7 +7760,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "openai",
@@ -7756,7 +7778,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "openai",
@@ -7774,7 +7796,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "openai",
@@ -7792,7 +7814,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "openai",
@@ -7810,7 +7832,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "openai",
@@ -7828,7 +7850,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "openai",
@@ -7846,7 +7868,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "openai",
@@ -7864,7 +7886,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "openai",
@@ -7882,7 +7904,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "openai",
@@ -7900,7 +7922,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "openai",
@@ -7918,7 +7940,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "openai",
@@ -7936,7 +7958,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "openai",
@@ -7954,7 +7976,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "openai",
@@ -7972,7 +7994,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "openai",
@@ -7990,7 +8012,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "openai",
@@ -8008,7 +8030,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "openai",
@@ -8026,7 +8048,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "openai",
@@ -8044,7 +8066,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "openai",
@@ -8062,7 +8084,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "openai",
@@ -8080,7 +8102,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "openai",
@@ -8098,7 +8120,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "openai",
@@ -8116,7 +8138,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "openai",
@@ -8134,7 +8156,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "openai",
@@ -8152,7 +8174,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "openai",
@@ -8170,7 +8192,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "openai",
@@ -8188,7 +8210,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "openai",
@@ -8206,7 +8228,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "openai",
@@ -8224,7 +8246,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "openai",
@@ -8242,7 +8264,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "openai",
@@ -8260,7 +8282,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "openai",
@@ -8278,7 +8300,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "openai",
@@ -8296,7 +8318,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "openai",
@@ -8314,7 +8336,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "openai",
@@ -8332,7 +8354,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "openai",
@@ -8350,7 +8372,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "openai",
@@ -8368,7 +8390,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "openai",
@@ -8386,7 +8408,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "openai",
@@ -8404,7 +8426,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "openai",
@@ -8422,7 +8444,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "openai",
@@ -8440,7 +8462,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "openai",
@@ -8458,7 +8480,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "openai",
@@ -8476,7 +8498,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "openai",
@@ -8494,7 +8516,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "openai",
@@ -8512,7 +8534,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "openai",
@@ -8530,7 +8552,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-24T08:13:04.711857Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "openai",
@@ -8548,7 +8570,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "openai",
@@ -8566,7 +8588,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "openai",
@@ -8584,7 +8606,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "openai",
@@ -8602,7 +8624,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "openai",
@@ -8620,7 +8642,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "openai",
@@ -8638,7 +8660,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "openai",
@@ -8656,7 +8678,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "openai",
@@ -8674,7 +8696,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "openai",
@@ -8692,7 +8714,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "openai",
@@ -8710,7 +8732,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "openai",
@@ -8728,7 +8750,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "openai",
@@ -8746,7 +8768,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "openai",
@@ -8764,7 +8786,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-24T08:13:04.711857Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "openai",
@@ -8782,7 +8804,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "openai",
@@ -8800,7 +8822,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "openai",
@@ -8818,7 +8840,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "openai",
@@ -8836,7 +8858,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-24T08:13:04.711857Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "openai",
@@ -8854,7 +8876,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "openai",
@@ -8872,7 +8894,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-24T08:13:04.711857Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "openai",
@@ -8890,7 +8912,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "openai",
@@ -8908,7 +8930,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "openai",
@@ -8926,7 +8948,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "openai",
@@ -8944,7 +8966,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "openai",
@@ -8962,7 +8984,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-24T08:13:04.711857Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "openai",
@@ -8980,7 +9002,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "openai",
@@ -8998,7 +9020,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "openai",
@@ -9016,7 +9038,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "openai",
@@ -9034,7 +9056,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "openai",
@@ -9052,7 +9074,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "openai",
@@ -9070,7 +9092,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "openai",
@@ -9088,7 +9110,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "openai",
@@ -9106,7 +9128,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "openai",
@@ -9124,7 +9146,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "openai",
@@ -9142,7 +9164,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "openai",
@@ -9160,7 +9182,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "openai",
@@ -9178,7 +9200,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "openai",
@@ -9196,7 +9218,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "openai",
@@ -9214,7 +9236,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-24T08:13:04.711857Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "openai",
@@ -9232,7 +9254,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "openai",
@@ -9250,7 +9272,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "openai",
@@ -9268,7 +9290,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-11-06T11:00:27.917776Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "openai",
@@ -9286,7 +9308,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "openai",
@@ -9304,7 +9326,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "openai",
@@ -9322,7 +9344,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "openai",
@@ -9340,7 +9362,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "openai",
@@ -9358,7 +9380,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "openai",
@@ -9376,7 +9398,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "openai",
@@ -9394,7 +9416,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-11-25T13:05:05.710578Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "openai",
@@ -9412,7 +9434,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-11-06T11:00:27.917776Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "openai",
@@ -9430,7 +9452,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "openai",
@@ -9448,7 +9470,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-31T09:44:22.320918Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "openai",
@@ -9466,7 +9488,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "openai",
@@ -9484,7 +9506,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "openai",
@@ -9502,7 +9524,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-11-25T13:05:05.710578Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "openai",
@@ -9520,7 +9542,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-27T09:06:30.143350Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "openai",
@@ -9538,7 +9560,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-11-18T11:51:10.307209Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "openai",
@@ -9556,7 +9578,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-11-25T13:05:05.710578Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "openai",
@@ -9574,7 +9596,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-11-18T11:51:10.307209Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "openai",
@@ -9592,7 +9614,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-11-25T13:05:05.710578Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "openai",
@@ -9610,7 +9632,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "openai",
@@ -9628,7 +9650,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "openai",
@@ -9646,7 +9668,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-24T08:13:04.711857Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "openai",
@@ -9664,7 +9686,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "openai",
@@ -9682,7 +9704,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "openai",
@@ -9700,7 +9722,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-24T08:13:04.711857Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "openai",
@@ -9718,7 +9740,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "openai",
@@ -9736,7 +9758,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "openai",
@@ -9754,7 +9776,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "openai",
@@ -9772,7 +9794,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "openai",
@@ -9790,7 +9812,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "openai",
@@ -9808,7 +9830,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-24T08:13:04.711857Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "openai",
@@ -9826,7 +9848,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "openai",
@@ -9844,7 +9866,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-11-10T11:19:38.945757Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "openai",
@@ -9862,7 +9884,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "openai",
@@ -9880,7 +9902,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "openai",
@@ -9898,7 +9920,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-11-05T11:04:04.606474Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "openai",
@@ -9916,7 +9938,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-11-05T11:04:04.606474Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "openai",
@@ -9934,7 +9956,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "openai",
@@ -9952,7 +9974,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-11-20T11:49:12.145930Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "openai",
@@ -9970,7 +9992,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "openai",
@@ -9988,7 +10010,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "openai",
@@ -10006,7 +10028,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "openai",
@@ -10024,7 +10046,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "openai",
@@ -10042,7 +10064,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "openai",
@@ -10060,7 +10082,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "openai",
@@ -10078,7 +10100,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "openai",
@@ -10096,7 +10118,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "openai",
@@ -10114,7 +10136,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-24T08:13:04.711857Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "openai",
@@ -10132,7 +10154,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "openai",
@@ -10150,7 +10172,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "openai",
@@ -10168,7 +10190,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-24T08:13:04.711857Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "openai",
@@ -10186,7 +10208,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "openai",
@@ -10204,7 +10226,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "openai",
@@ -10222,7 +10244,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "openai",
@@ -10240,7 +10262,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "openai",
@@ -10258,7 +10280,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "openai",
@@ -10276,7 +10298,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "openai",
@@ -10294,7 +10316,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "openai",
@@ -10312,7 +10334,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "openai",
@@ -10330,7 +10352,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "openai",
@@ -10348,7 +10370,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "openai",
@@ -10366,7 +10388,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-24T08:13:04.711857Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "openai",
@@ -10384,7 +10406,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "openai",
@@ -10402,7 +10424,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "openai",
@@ -10420,7 +10442,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "openai",
@@ -10438,7 +10460,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "openai",
@@ -10456,7 +10478,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "openai",
@@ -10474,7 +10496,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "openai",
@@ -10492,7 +10514,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "openai",
@@ -10510,7 +10532,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "openai",
@@ -10528,7 +10550,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "openai",
@@ -10546,7 +10568,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "openai",
@@ -10564,7 +10586,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "openai",
@@ -10582,7 +10604,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-11-17T11:59:07.256321Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "openai",
@@ -10600,7 +10622,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "openai",
@@ -10618,7 +10640,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-11-19T11:48:41.884889Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "openai",
@@ -10636,7 +10658,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "openai",
@@ -10654,7 +10676,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "openai",
@@ -10672,7 +10694,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "openai",
@@ -10690,7 +10712,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "openai",
@@ -10708,7 +10730,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "openai",
@@ -10726,7 +10748,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "openai",
@@ -10744,7 +10766,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "openai",
@@ -10762,7 +10784,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "openai",
@@ -10780,7 +10802,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "openai",
@@ -10798,7 +10820,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "openai",
@@ -10816,7 +10838,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "openai",
@@ -10834,7 +10856,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "openai",
@@ -10852,7 +10874,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "openai",
@@ -10870,7 +10892,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "openai",
@@ -10888,7 +10910,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "openai",
@@ -10906,7 +10928,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "openai",
@@ -10924,7 +10946,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "openai",
@@ -10942,7 +10964,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "openai",
@@ -10960,7 +10982,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "openai",
@@ -10978,7 +11000,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "openai",
@@ -10996,7 +11018,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "openai",
@@ -11014,7 +11036,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "openai",
@@ -11032,7 +11054,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "openai",
@@ -11050,7 +11072,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "openai",
@@ -11068,7 +11090,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "openai",
@@ -11086,7 +11108,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "openai",
@@ -11104,7 +11126,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "openai",
@@ -11122,7 +11144,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "openai",
@@ -11140,7 +11162,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     },
     {
       "platform": "openai",
@@ -11158,7 +11180,7 @@
       "replacements": [],
       "ambiguous": false,
       "first_seen": "2026-10-19T00:01:14.246902Z",
-      "last_seen": "2026-12-08T14:35:08.836719Z"
+      "last_seen": "2026-12-09T16:54:50.997571Z"
     }
   ]
 }
